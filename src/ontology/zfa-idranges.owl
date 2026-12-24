@@ -45,7 +45,7 @@ Datatype: idrange:2
         allocatedto: "ybradford"
     
     EquivalentTo: 
-        xsd:integer[>= 006999 , <= 007999]
+        xsd:integer[>= 007000 , <= 007999]
     
     Datatype: idrange:3
     

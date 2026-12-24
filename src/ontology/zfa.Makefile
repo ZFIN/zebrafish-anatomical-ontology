@@ -82,7 +82,7 @@ add_ntr_robot:
 	$(MAKE) add_ntr_robot_zfa add_ntr_robot_zfs -B
 
 help:
-	@echo "$$data"
+	@echo "$$ODK_HELP_MESSAGE"
 	@echo "Available ROBOT template targets:"
 	@echo "  add_ntr_robot: Add new terms from either ZFA or ZFS ROBOT template spreadsheets"
 	@echo "  add_ntr_robot_zfa: Add new terms to ZFA from ROBOT template spreadsheet"
